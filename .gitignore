@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Claude Code (kept local, not published to the site)
+CLAUDE.md
+.claude/
